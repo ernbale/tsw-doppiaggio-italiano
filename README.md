@@ -15,8 +15,8 @@ La mod è anche su **[Train Sim Community](https://www.trainsimcommunity.com/mod
 
 | Scarica | Per quale gioco | Cosa contiene |
 |---|---|---|
-| `TSW7_Italiano.zip` | **TSW 7 e TSW 6** | Versione **tutto italiano**: dialoghi, testi italiani mancanti e tutti gli annunci con voci italiane naturali (260 MB) |
-| `TSW7_Italiano_Accenti.zip` | TSW 7 | Stesso doppiaggio, ma gli annunci sono detti in italiano con l'accento del paese (tedesco, inglese, giapponese, americano); i nomi delle stazioni restano con la voce originale (193 MB) |
+| `TSW7_Italiano.zip` | **TSW 7 e TSW 6** | Versione **tutto italiano**: dialoghi, testi italiani mancanti e tutti gli annunci con voci italiane naturali (266 MB) |
+| `TSW7_Italiano_Accenti.zip` | TSW 7 | Stesso doppiaggio, ma gli annunci sono detti in italiano con l'accento del paese (tedesco, inglese, giapponese, americano); i nomi delle stazioni restano con la voce originale (197 MB) |
 | `TSW6_Italiano.zip` | TSW 6 | Vecchio file solo per TSW 6, senza gli annunci composti (90 MB). Serve solo se l'altro dà problemi |
 
 Ogni zip contiene un solo file, per esempio `!TSW7_Italiano.pak`: è quello da mettere nel gioco.
@@ -60,18 +60,18 @@ Il doppiaggio copre **tutte** le frasi parlate che hanno un sottotitolo nel gioc
 | Lipsia – Dresda | 173 |
 | East Coast Main Line: Peterborough – Doncaster | 125 |
 | Norimberga – Würzburg | 114 |
-| Morristown | 108 |
+| Morristown | 111 |
 | Vorarlberg | 97 |
+| Norimberga – Ingolstadt (alta velocità) | 96 |
 | Airedale & Wharfedale | 74 |
 | Riviera Line | 69 |
 | Vectron Railpool | 63 |
 | Tadami Line (Giappone, Kiha 40) | 60 |
-| Norimberga – Ingolstadt (alta velocità) | 54 |
 | Linea del Bernina (Tirano, Allegra) | 43 |
 | ICE 4 (BR 412) | 30 |
 | S-Bahn di Lipsia (Talent 2) | 26 |
 | Metropolitana di Londra 1938 Stock | 24 |
-| **Totale** | **2.196** |
+| **Totale** | **2.241** |
 
 I testi sono quelli **italiani ufficiali** del gioco, gli stessi dei sottotitoli. Fanno eccezione le frasi che nel gioco
 non hanno il testo italiano (Norimberga – Ingolstadt, Tadami Line, Bernina, 1938 Stock e poche frasi sparse): quelle le ho tradotte io.
@@ -92,6 +92,7 @@ Sono in italiano anche gli annunci registrati delle stazioni tedesche, inglesi e
 
 Alcuni DLC non hanno l'italiano nemmeno nei testi. Il file aggiunge i testi italiani di:
 - **Tadami Line** e Kiha 40: sottotitoli, messaggi a schermo, compiti e menù;
+- **Norimberga – Ingolstadt**: scenari, introduzioni, obiettivi, nomi dei servizi e delle carrozze;
 - **BR 101 e ICE 3** (Norimberga – Ingolstadt): nomi di pulsanti e leve in cabina;
 - **Linea del Bernina** e **1938 Stock**: rotta, treni e carri.
 
@@ -101,6 +102,7 @@ Dove possibile ho usato gli stessi termini della traduzione ufficiale degli altr
 
 - Il vociare dei passeggeri nelle stazioni, che è rumore di fondo.
 - Gli annunci in spagnolo e creolo di Miami.
+- La voce narrante del video di presentazione di Dresda – Riesa e le voci dei sistemi di cabina tedeschi.
 - I dialoghi delle rotte e delle locomotive che non sono nella tabella.
 
 ## TSW 6 e TSW 7 con lo stesso file
@@ -121,8 +123,8 @@ Get-FileHash .\!TSW7_Italiano.pak -Algorithm SHA256
 
 | File | SHA-256 |
 |---|---|
-| `!TSW7_Italiano.pak` | `dd4cbfafc3bc67eb5f48f59b98214c7bde811818fa8f090ee70e951f8408894f` |
-| `!TSW7_Italiano_Accenti.pak` | `243b634247d79e08ba2adbbe4340ed89c05b111a4f6495d961f409e8342f68a0` |
+| `!TSW7_Italiano.pak` | `85fde481c0f6cdb81344950936bcab1b010d4258e0756a57dc6354481dd33464` |
+| `!TSW7_Italiano_Accenti.pak` | `59af2ebb708449213c4096ad21d4758116fb6bfb54b1c69527367fcea611cfdf` |
 | `!TSW6_Italiano.pak` | `5d28e95ab635be6cabee6782b7a187d0e3d36c8d049eec48c38ad3ee8c08a886` |
 
 ## Domande veloci
