@@ -15,8 +15,8 @@ La mod è anche su **[Train Sim Community](https://www.trainsimcommunity.com/mod
 
 | Scarica | Per quale gioco | Cosa contiene |
 |---|---|---|
-| `TSW7_Italiano.zip` | **TSW 7 e TSW 6** | Versione **tutto italiano**: dialoghi, testi italiani mancanti e tutti gli annunci con voci italiane naturali (266 MB) |
-| `TSW7_Italiano_Accenti.zip` | TSW 7 | Stesso doppiaggio, ma gli annunci sono detti in italiano con l'accento del paese (tedesco, inglese, giapponese, americano); i nomi delle stazioni restano con la voce originale (197 MB) |
+| `TSW7_Italiano.zip` | **TSW 7 e TSW 6** | Versione **tutto italiano**: dialoghi, avvisi di cabina, testi italiani mancanti e tutti gli annunci con voci italiane naturali (268 MB) |
+| `TSW7_Italiano_Accenti.zip` | TSW 7 | Stesso doppiaggio, ma gli annunci sono detti in italiano con l'accento del paese (tedesco, inglese, giapponese, americano); i nomi delle stazioni restano con la voce originale (201 MB) |
 | `TSW6_Italiano.zip` | TSW 6 | Vecchio file solo per TSW 6, senza gli annunci composti (90 MB). Serve solo se l'altro dà problemi |
 
 Ogni zip contiene un solo file, per esempio `!TSW7_Italiano.pak`: è quello da mettere nel gioco.
@@ -75,7 +75,7 @@ Il doppiaggio copre **tutte** le frasi parlate che hanno un sottotitolo nel gioc
 
 I testi sono quelli **italiani ufficiali** del gioco, gli stessi dei sottotitoli. Fanno eccezione le frasi che nel gioco
 non hanno il testo italiano (Norimberga – Ingolstadt, Tadami Line, Bernina, 1938 Stock e poche frasi sparse): quelle le ho tradotte io.
-Le voci sono sintetiche.
+Le voci sono sintetiche. È doppiata anche la voce narrante del video di presentazione di Dresda – Riesa.
 
 ### Annunci a bordo e in stazione
 
@@ -87,6 +87,18 @@ Ogni pezzo è ritagliato da una frase intera detta dalla voce, così non ci sono
 I pezzi si incastrano nell'ordine delle parole originale, quindi qualche frase può suonare un po' «tradotta».
 
 Sono in italiano anche gli annunci registrati delle stazioni tedesche, inglesi e della Tadami Line.
+
+### Avvisi parlati della cabina
+
+Sui treni tedeschi la cabina avvisa a voce: frenatura d'urgenza, Sifa, porte aperte, chiusura porte, guasto, freno a molla e così via.
+Nel gioco queste voci sono in tedesco e non hanno sottotitoli: le ho trascritte dall'audio originale e tradotte. Sono 26 frasi, dette
+da una voce maschile come nell'originale, per 249 file audio su 19 treni:
+
+- **BR 101, BR 146, BR 185, BR 411, BR 440, ICE 1, ICE 3, ICE 4, Vectron** e la carrozza semipilota della Norimberga – Ingolstadt;
+- la locomotiva **NJT** del Centro di Addestramento (messaggi del cambio diesel/elettrico, in origine in inglese);
+- il **KiHa 40** della Tadami Line (avviso dell'ATS, in origine in giapponese).
+
+Ogni frase ha lo stesso volume dell'originale, e dove prima della voce c'è un gong o un tono l'ho lasciato.
 
 ### Testi aggiunti
 
@@ -102,7 +114,7 @@ Dove possibile ho usato gli stessi termini della traduzione ufficiale degli altr
 
 - Il vociare dei passeggeri nelle stazioni, che è rumore di fondo.
 - Gli annunci in spagnolo e creolo di Miami.
-- La voce narrante del video di presentazione di Dresda – Riesa e le voci dei sistemi di cabina tedeschi.
+- Campanelli, cicalini e toni della cabina, e le copie in inglese e olandese degli avvisi del Vectron (servono al selettore di lingua del treno).
 - I dialoghi delle rotte e delle locomotive che non sono nella tabella.
 
 ## TSW 6 e TSW 7 con lo stesso file
@@ -123,8 +135,8 @@ Get-FileHash .\!TSW7_Italiano.pak -Algorithm SHA256
 
 | File | SHA-256 |
 |---|---|
-| `!TSW7_Italiano.pak` | `85fde481c0f6cdb81344950936bcab1b010d4258e0756a57dc6354481dd33464` |
-| `!TSW7_Italiano_Accenti.pak` | `59af2ebb708449213c4096ad21d4758116fb6bfb54b1c69527367fcea611cfdf` |
+| `!TSW7_Italiano.pak` | `5fd6ed884ff476f4846392d255fd7f1d2d012cec3878fbbcb7a0f5a14673cd22` |
+| `!TSW7_Italiano_Accenti.pak` | `193bccdf482ea934716f252707952c232183dc04a146f14644d60f22baab1994` |
 | `!TSW6_Italiano.pak` | `5d28e95ab635be6cabee6782b7a187d0e3d36c8d049eec48c38ad3ee8c08a886` |
 
 ## Domande veloci
@@ -140,15 +152,15 @@ Get-FileHash .\!TSW7_Italiano.pak -Algorithm SHA256
 
 ## Come è fatta
 
-- **[Claude Code](https://claude.com/claude-code)** di Anthropic, con i modelli **Claude Opus 5.5**, **Claude Opus 5** e **Claude Fable 5.1**
-  (settembre–ottobre 2026). Ha esplorato i file del gioco, trovato tutte le frasi parlate e i testi, scritto gli strumenti
+- **[Claude Code](https://claude.com/claude-code)** di Anthropic, con i modelli **Claude Opus 5.5**, **Claude Opus 5**, **Claude Fable 5.1** e **Claude Fable 5.2**
+  (settembre–dicembre 2026). Ha esplorato i file del gioco, trovato tutte le frasi parlate e i testi, scritto gli strumenti
   per smontare e ricostruire i file audio di Unreal Engine e i pacchetti `.pak`, e controllato il risultato.
 - **[ElevenLabs](https://elevenlabs.io)** per le voci:
   - *Text to Speech* `eleven_multilingual_v2` per i dialoghi e gli annunci in italiano (anche quelli con accento giapponese);
   - *Text to Speech* `eleven_turbo_v2_5` per gli annunci con accento inglese;
   - *Speech to Speech* `eleven_multilingual_sts_v2` per gli annunci con accento tedesco;
   - *Speech to Text* `scribe_v1` per trascrivere gli annunci originali che non hanno sottotitoli e per ricontrollare le voci generate;
-  - voci della libreria ElevenLabs: **George** (dialoghi e tutorial), **GianP** e **Tiziana** (annunci della versione tutto italiano),
+  - voci della libreria ElevenLabs: **George** (dialoghi e tutorial), **GianP** e **Tiziana** (annunci della versione tutto italiano; GianP anche per gli avvisi di cabina),
     **Hans**, **Alice**, **Konoha**, **Daniel**, **Brian** e **Jessica** (annunci con accento tedesco, inglese, giapponese e americano).
 - **Sintesi vocale di macOS** (voce tedesca *Anna*) come base per gli annunci con accento tedesco, poi trasformata con *Speech to Speech*.
 - **[repak](https://github.com/trumank/repak)** per creare i pacchetti `.pak`.
